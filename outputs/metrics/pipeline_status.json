@@ -1,0 +1,9 @@
+{
+  "hdfs": "hdfs://localhost:9000/user/disaster_management",
+  "spark": "completed",
+  "dataset": "data\\raw\\usgs_earthquakes.csv",
+  "hdfs_verified": true,
+  "records": 265212,
+  "last_run_utc": "2026-12-02T15:27:18.3362974Z",
+  "source": "USGS FDSN Event Web Service"
+}

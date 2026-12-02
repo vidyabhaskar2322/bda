@@ -1,0 +1,1 @@
+The pipeline retrieves dated earthquake records directly from the USGS FDSN Event Web Service. Raw downloads are intentionally not committed. A limited, clearly marked offline sample is bundled so the dashboard and ML workflow remain usable without network access.

@@ -1,0 +1,172 @@
+{
+  "target": "Observed earthquake magnitude band (not a future event probability)",
+  "source": "USGS FDSN Event Web Service",
+  "validation": "25% geographic-cell holdout; cells rounded to 1 degree",
+  "records": 265212,
+  "train_records": 191423,
+  "test_records": 73789,
+  "classes": [
+    "Low Risk",
+    "Moderate Risk",
+    "High Risk",
+    "Critical Risk"
+  ],
+  "accuracy": 0.9407770805946686,
+  "precision_weighted": 0.9387143810416482,
+  "recall_weighted": 0.9407770805946686,
+  "f1_weighted": 0.9387483922679474,
+  "confusion_labels": [
+    "Low Risk",
+    "Moderate Risk",
+    "High Risk",
+    "Critical Risk"
+  ],
+  "confusion_matrix": [
+    [
+      39514,
+      523,
+      1,
+      1
+    ],
+    [
+      886,
+      28045,
+      702,
+      50
+    ],
+    [
+      94,
+      1536,
+      1752,
+      378
+    ],
+    [
+      2,
+      9,
+      188,
+      108
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "cat__mag_type_mww",
+      "importance": 0.21217892796937102
+    },
+    {
+      "feature": "cat__mag_type_mb",
+      "importance": 0.16792917841354696
+    },
+    {
+      "feature": "num__latitude",
+      "importance": 0.1425803099292074
+    },
+    {
+      "feature": "num__longitude",
+      "importance": 0.13556639415338906
+    },
+    {
+      "feature": "cat__mag_type_ml",
+      "importance": 0.1351078871593838
+    },
+    {
+      "feature": "num__depth_km",
+      "importance": 0.08416134521503614
+    },
+    {
+      "feature": "cat__mag_type_md",
+      "importance": 0.043812923652377836
+    },
+    {
+      "feature": "num__hour",
+      "importance": 0.038552302882992676
+    },
+    {
+      "feature": "num__month",
+      "importance": 0.028099144493957808
+    },
+    {
+      "feature": "cat__mag_type_mwr",
+      "importance": 0.006027323095026569
+    },
+    {
+      "feature": "cat__mag_type_mw",
+      "importance": 0.003088799457437991
+    },
+    {
+      "feature": "cat__mag_type_mwb",
+      "importance": 0.0015993463387457914
+    },
+    {
+      "feature": "cat__mag_type_mb_lg",
+      "importance": 0.0010651145040782403
+    },
+    {
+      "feature": "cat__mag_type_mlr",
+      "importance": 0.00012977556902882273
+    },
+    {
+      "feature": "cat__mag_type_ml(texnet)",
+      "importance": 7.582287935682067e-05
+    },
+    {
+      "feature": "cat__mag_type_mwp",
+      "importance": 2.2875354477548186e-05
+    },
+    {
+      "feature": "cat__mag_type_mh",
+      "importance": 2.5289325855482294e-06
+    },
+    {
+      "feature": "cat__mag_type_mlg",
+      "importance": 0.0
+    },
+    {
+      "feature": "cat__mag_type_mlv",
+      "importance": 0.0
+    },
+    {
+      "feature": "cat__mag_type_ms_20",
+      "importance": 0.0
+    }
+  ],
+  "classification_report": {
+    "Low Risk": {
+      "precision": 0.9757506914263138,
+      "recall": 0.9868877844102001,
+      "f1-score": 0.9812876389147576,
+      "support": 40039.0
+    },
+    "Moderate Risk": {
+      "precision": 0.9313253412147577,
+      "recall": 0.9448168985614661,
+      "f1-score": 0.9380226102080407,
+      "support": 29683.0
+    },
+    "High Risk": {
+      "precision": 0.662883087400681,
+      "recall": 0.46595744680851064,
+      "f1-score": 0.5472434796189286,
+      "support": 3760.0
+    },
+    "Critical Risk": {
+      "precision": 0.2011173184357542,
+      "recall": 0.3517915309446254,
+      "f1-score": 0.2559241706161137,
+      "support": 307.0
+    },
+    "accuracy": 0.9407770805946686,
+    "macro avg": {
+      "precision": 0.6927691096193767,
+      "recall": 0.6873634151812006,
+      "f1-score": 0.6806194748394601,
+      "support": 73789.0
+    },
+    "weighted avg": {
+      "precision": 0.938714381041648,
+      "recall": 0.9407770805946686,
+      "f1-score": 0.9387483922679473,
+      "support": 73789.0
+    }
+  },
+  "limitations": "This model classifies severity among earthquake records using location, depth and origin-time features. It does not predict whether/when an earthquake will occur, is not calibrated, and is not an emergency warning."
+}
